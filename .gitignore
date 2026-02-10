@@ -1,0 +1,27 @@
+# Build artifacts
+apk_contents/
+*.tmp
+*.bak
+*.log
+
+# Keystore files (sensitive)
+*.keystore
+*.jks
+
+# Large decompiled directory (can be regenerated)
+# Uncomment if you want to exclude it from repo
+# decompiled/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*~
+.swp
+.swo
